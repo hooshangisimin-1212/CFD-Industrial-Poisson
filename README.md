@@ -64,4 +64,5 @@ Typical runtime (50x50 grid):
 
 ## Author
 
-Simin Hooshangis
+
+Simin Hooshangi
